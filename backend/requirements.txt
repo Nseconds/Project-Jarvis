@@ -1,0 +1,9 @@
+﻿fastapi
+uvicorn
+google-genai
+openai
+sqlite-utils
+pydantic
+mcp
+edge-tts
+SpeechRecognition
