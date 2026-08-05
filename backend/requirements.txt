@@ -7,3 +7,7 @@ pydantic
 mcp
 edge-tts
 SpeechRecognition
+pyttsx3 
+edge-tts 
+pygame 
+pyaudio
